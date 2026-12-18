@@ -1,0 +1,16 @@
+{
+  "blackswan":      [{"obj_id": 1, "text": "the black swan swimming on the water"}],
+  "camel":          [{"obj_id": 1, "text": "the camel walking"}],
+  "car-roundabout": [{"obj_id": 1, "text": "the car driving around the roundabout"}],
+  "car-shadow":     [{"obj_id": 1, "text": "the car driving on the road"}],
+  "dance-twirl":    [{"obj_id": 1, "text": "the woman dancing and twirling"}],
+  "dog":            [{"obj_id": 1, "text": "the dog running and jumping"}],
+  "drift-chicane":  [{"obj_id": 1, "text": "the drifting car"}],
+  "drift-straight": [{"obj_id": 1, "text": "the drifting car"}],
+  "goat":           [{"obj_id": 1, "text": "the goat"}],
+  "gold-fish":      [{"obj_id": 1, "text": "the goldfish swimming"}],
+  "lab-coat":       [{"obj_id": 1, "text": "the person wearing a white lab coat"}],
+  "libby":          [{"obj_id": 1, "text": "the small dog jumping over the hurdle"}],
+  "parkour":        [{"obj_id": 1, "text": "the person doing parkour"}],
+  "breakdance":     [{"obj_id": 1, "text": "the person breakdancing"}]
+}
